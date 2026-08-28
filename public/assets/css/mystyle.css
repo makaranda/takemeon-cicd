@@ -555,9 +555,11 @@ form.search-box {
 .justify-content-right{
   justify-content: right;
 }
+
 .justify-content-left{
   justify-content: left;
 }
+
 .justify-content-center{
   justify-content: center;
 }
